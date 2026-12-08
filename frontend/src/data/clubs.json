@@ -1,0 +1,1301 @@
+[
+  {
+    "id": "c01",
+    "slug": "phong-thi-nghiem-sinh-vien",
+    "name": "Phòng Thí nghiệm Sinh viên",
+    "shortName": "LAB Sinh viên",
+    "category": "research",
+    "tagline": "Cùng biến câu hỏi thành những nghiên cứu nhỏ.",
+    "description": "Nhóm chọn đề tài, đọc tài liệu và trình bày kết quả thử nghiệm để cùng góp ý.",
+    "coverImageUrl": "/images/clubs/research.webp",
+    "isCoverIllustrative": true,
+    "featured": true,
+    "activities": [
+      {
+        "name": "Thảo luận bài báo",
+        "description": "Đọc một bài nghiên cứu và trao đổi cách đặt giả thuyết.",
+        "type": "workshop",
+        "frequency": "Mỗi tuần"
+      },
+      {
+        "name": "Đề tài mini",
+        "description": "Lập kế hoạch và thu thập dữ liệu theo nhóm.",
+        "type": "project",
+        "frequency": "Theo học kỳ"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Nghiên cứu",
+        "description": "Hướng dẫn đọc tài liệu và góp ý đề cương.",
+        "roleTags": [
+          "specialist"
+        ],
+        "skillTags": [
+          "technical",
+          "problem"
+        ]
+      },
+      {
+        "name": "Ban Chia sẻ",
+        "description": "Chuẩn bị buổi trình bày nội bộ.",
+        "roleTags": [
+          "organizer",
+          "member"
+        ],
+        "skillTags": [
+          "speaking",
+          "teamwork"
+        ]
+      }
+    ],
+    "benefits": [
+      "Luyện đọc tài liệu khoa học",
+      "Thử quy trình làm nghiên cứu theo nhóm"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FIXED",
+      "sessions": [
+        {
+          "day": "WEDNESDAY",
+          "timeSlot": "EVENING",
+          "required": true
+        }
+      ],
+      "description": "Tối thứ Tư"
+    },
+    "monthlyFee": 50000,
+    "weeklyHours": 6,
+    "commitmentLevel": "MEDIUM",
+    "requirements": [
+      "Đọc tài liệu trước buổi thảo luận"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c01-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/research.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "research"
+      ],
+      "goalTags": [
+        "specialize",
+        "career"
+      ],
+      "skillTags": [
+        "technical",
+        "teamwork",
+        "problem"
+      ],
+      "outcomeTags": [
+        "project",
+        "competition"
+      ],
+      "activityTags": [
+        "workshop",
+        "project",
+        "contest"
+      ],
+      "experienceTags": [
+        "learn",
+        "solve"
+      ],
+      "environmentTags": [
+        "structured",
+        "learning"
+      ],
+      "roleTags": [
+        "specialist",
+        "organizer",
+        "member"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c02",
+    "slug": "xuong-lap-trinh-mo",
+    "name": "Xưởng Lập trình Mở",
+    "shortName": "XLM",
+    "category": "technology",
+    "tagline": "Học lập trình qua những sản phẩm tự tay xây dựng.",
+    "description": "Sinh viên xây dựng sản phẩm web nhỏ, chia sẻ tài liệu và thực hành phản hồi mã nguồn. Bạn mới có thể bắt đầu với một nhiệm vụ vừa sức.",
+    "coverImageUrl": "/images/clubs/tech.webp",
+    "isCoverIllustrative": true,
+    "featured": true,
+    "activities": [
+      {
+        "name": "Workshop lập trình",
+        "description": "Thực hành kỹ thuật web theo ví dụ.",
+        "type": "workshop",
+        "frequency": "Mỗi tháng"
+      },
+      {
+        "name": "Dự án mã nguồn mở",
+        "description": "Cùng tạo công cụ phục vụ sinh viên.",
+        "type": "project",
+        "frequency": "Mỗi học kỳ"
+      },
+      {
+        "name": "Đọc mã cùng nhau",
+        "description": "Trao đổi phản hồi cho từng thay đổi nhỏ.",
+        "type": "workshop",
+        "frequency": "Mỗi tuần"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Kỹ thuật",
+        "description": "Thiết kế, lập trình và kiểm thử phần mềm.",
+        "roleTags": [
+          "specialist",
+          "lead"
+        ],
+        "skillTags": [
+          "technical",
+          "problem",
+          "teamwork"
+        ]
+      },
+      {
+        "name": "Ban Cộng đồng",
+        "description": "Kết nối người mới với nhóm dự án.",
+        "roleTags": [
+          "people",
+          "member"
+        ],
+        "skillTags": [
+          "teamwork",
+          "confidence"
+        ]
+      }
+    ],
+    "benefits": [
+      "Có sản phẩm đưa vào hồ sơ cá nhân",
+      "Thực hành làm việc nhóm và đọc mã"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FIXED",
+      "sessions": [
+        {
+          "day": "FRIDAY",
+          "timeSlot": "EVENING",
+          "required": false
+        },
+        {
+          "day": "SATURDAY",
+          "timeSlot": "MORNING",
+          "required": true
+        }
+      ],
+      "description": "Tối thứ Sáu và sáng thứ Bảy"
+    },
+    "monthlyFee": 0,
+    "weeklyHours": 4,
+    "commitmentLevel": "MEDIUM",
+    "requirements": [
+      "Tham gia buổi làm việc nhóm sáng thứ Bảy"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c02-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/tech.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "technology"
+      ],
+      "goalTags": [
+        "specialize",
+        "career",
+        "discover"
+      ],
+      "skillTags": [
+        "technical",
+        "teamwork",
+        "problem"
+      ],
+      "outcomeTags": [
+        "project",
+        "competition"
+      ],
+      "activityTags": [
+        "workshop",
+        "project"
+      ],
+      "experienceTags": [
+        "learn",
+        "solve"
+      ],
+      "environmentTags": [
+        "structured",
+        "learning"
+      ],
+      "roleTags": [
+        "specialist",
+        "lead",
+        "people",
+        "member"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c03",
+    "slug": "goc-van-hoa-nhat",
+    "name": "Góc Văn hóa Nhật",
+    "shortName": "Góc Nhật",
+    "category": "languages",
+    "tagline": "Điểm hẹn cho những bạn yêu tiếng Nhật và văn hóa Nhật Bản.",
+    "description": "Trò chơi ngôn ngữ, hội thoại nhóm nhỏ và trải nghiệm thủ công giúp bạn tìm hiểu văn hóa Nhật Bản ở nhịp độ vừa phải.",
+    "coverImageUrl": "/images/clubs/culture.webp",
+    "isCoverIllustrative": true,
+    "featured": true,
+    "activities": [
+      {
+        "name": "Giao lưu tiếng Nhật",
+        "description": "Luyện hội thoại qua tình huống đời thường.",
+        "type": "exchange",
+        "frequency": "Hai tuần một lần"
+      },
+      {
+        "name": "Workshop văn hóa",
+        "description": "Tìm hiểu chủ đề văn hóa và làm đồ thủ công.",
+        "type": "workshop",
+        "frequency": "Mỗi tháng"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Ngôn ngữ",
+        "description": "Chuẩn bị trò chơi và câu hỏi hội thoại.",
+        "roleTags": [
+          "specialist",
+          "member"
+        ],
+        "skillTags": [
+          "language",
+          "speaking"
+        ]
+      },
+      {
+        "name": "Ban Văn hóa",
+        "description": "Tổ chức các hoạt động thực hành.",
+        "roleTags": [
+          "organizer",
+          "creative"
+        ],
+        "skillTags": [
+          "creativity",
+          "leadership"
+        ]
+      }
+    ],
+    "benefits": [
+      "Luyện nói trong nhóm nhỏ",
+      "Gặp bạn cùng quan tâm tiếng Nhật"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FLEXIBLE",
+      "sessions": [],
+      "description": "Đăng ký hoạt động theo lịch từng tuần"
+    },
+    "monthlyFee": 75000,
+    "weeklyHours": 2,
+    "commitmentLevel": "LOW",
+    "requirements": [
+      "Quan tâm ngôn ngữ hoặc văn hóa Nhật Bản"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c03-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/culture.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1528605248644-14dd04022da1",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "languages"
+      ],
+      "goalTags": [
+        "friends",
+        "fun",
+        "communicate",
+        "discover"
+      ],
+      "skillTags": [
+        "language",
+        "speaking",
+        "creativity",
+        "confidence"
+      ],
+      "outcomeTags": [
+        "belonging",
+        "confidence",
+        "memories"
+      ],
+      "activityTags": [
+        "exchange",
+        "workshop"
+      ],
+      "experienceTags": [
+        "meet",
+        "learn",
+        "create"
+      ],
+      "environmentTags": [
+        "friendly",
+        "learning"
+      ],
+      "roleTags": [
+        "specialist",
+        "member",
+        "organizer",
+        "creative"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c04",
+    "slug": "ban-tron-tranh-bien",
+    "name": "Bàn tròn Tranh biện",
+    "shortName": "BTTB",
+    "category": "languages",
+    "tagline": "Luyện tiếng Anh qua đối thoại và phản biện.",
+    "description": "Các nhóm tìm hiểu một đề tài, luyện đặt câu hỏi và trình bày quan điểm bằng tiếng Anh trong môi trường có góp ý.",
+    "coverImageUrl": "/images/clubs/debate.webp",
+    "isCoverIllustrative": true,
+    "featured": false,
+    "activities": [
+      {
+        "name": "Thảo luận tiếng Anh",
+        "description": "Trao đổi chủ đề theo cặp hoặc nhóm.",
+        "type": "exchange",
+        "frequency": "Mỗi tuần"
+      },
+      {
+        "name": "Trận tranh biện thử",
+        "description": "Phân vai, lập luận và nhận phản hồi.",
+        "type": "contest",
+        "frequency": "Mỗi tháng"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Nội dung",
+        "description": "Tìm đề tài và xây dựng hướng dẫn.",
+        "roleTags": [
+          "specialist",
+          "lead"
+        ],
+        "skillTags": [
+          "language",
+          "problem"
+        ]
+      },
+      {
+        "name": "Ban Kết nối",
+        "description": "Ghép nhóm luyện nói cho người mới.",
+        "roleTags": [
+          "people",
+          "member"
+        ],
+        "skillTags": [
+          "speaking",
+          "confidence"
+        ]
+      }
+    ],
+    "benefits": [
+      "Tự tin hơn khi phát biểu",
+      "Rèn lập luận bằng tiếng Anh"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FIXED",
+      "sessions": [
+        {
+          "day": "SUNDAY",
+          "timeSlot": "AFTERNOON",
+          "required": true
+        }
+      ],
+      "description": "Chiều Chủ nhật"
+    },
+    "monthlyFee": 0,
+    "weeklyHours": 4,
+    "commitmentLevel": "MEDIUM",
+    "requirements": [
+      "Đọc trước chủ đề để tham gia thảo luận"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c04-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/debate.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "languages"
+      ],
+      "goalTags": [
+        "communicate",
+        "career",
+        "friends"
+      ],
+      "skillTags": [
+        "language",
+        "speaking",
+        "teamwork",
+        "confidence",
+        "problem"
+      ],
+      "outcomeTags": [
+        "confidence",
+        "competition",
+        "belonging"
+      ],
+      "activityTags": [
+        "exchange",
+        "contest",
+        "workshop"
+      ],
+      "experienceTags": [
+        "meet",
+        "learn",
+        "solve"
+      ],
+      "environmentTags": [
+        "learning",
+        "challenging"
+      ],
+      "roleTags": [
+        "specialist",
+        "lead",
+        "people",
+        "member"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c05",
+    "slug": "tram-y-tuong-khoi-nghiep",
+    "name": "Trạm Ý tưởng Khởi nghiệp",
+    "shortName": "TYT",
+    "category": "business",
+    "tagline": "Từ một vấn đề nhỏ đến nguyên mẫu đầu tiên.",
+    "description": "Đội nhóm phỏng vấn sinh viên, lập nguyên mẫu đơn giản, trình bày kết quả và lên kế hoạch thử nghiệm tiếp theo.",
+    "coverImageUrl": "/images/clubs/startup.webp",
+    "isCoverIllustrative": true,
+    "featured": false,
+    "activities": [
+      {
+        "name": "Phỏng vấn người dùng",
+        "description": "Tìm vấn đề thực tế trong môi trường học tập.",
+        "type": "project",
+        "frequency": "Theo dự án"
+      },
+      {
+        "name": "Pitch ý tưởng",
+        "description": "Trình bày giải pháp và lắng nghe phản biện.",
+        "type": "workshop",
+        "frequency": "Mỗi tháng"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Sản phẩm",
+        "description": "Lập kế hoạch thử nghiệm và dựng nguyên mẫu.",
+        "roleTags": [
+          "specialist",
+          "lead"
+        ],
+        "skillTags": [
+          "problem",
+          "creativity"
+        ]
+      },
+      {
+        "name": "Ban Đối ngoại",
+        "description": "Kết nối khách mời và người thử nghiệm.",
+        "roleTags": [
+          "partnerships",
+          "organizer"
+        ],
+        "skillTags": [
+          "speaking",
+          "leadership"
+        ]
+      }
+    ],
+    "benefits": [
+      "Thử phát triển ý tưởng từ đầu",
+      "Rèn kỹ năng trình bày"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FIXED",
+      "sessions": [
+        {
+          "day": "TUESDAY",
+          "timeSlot": "AFTERNOON",
+          "required": true
+        },
+        {
+          "day": "SATURDAY",
+          "timeSlot": "AFTERNOON",
+          "required": true
+        }
+      ],
+      "description": "Chiều thứ Ba và chiều thứ Bảy"
+    },
+    "monthlyFee": 160000,
+    "weeklyHours": 8,
+    "commitmentLevel": "HIGH",
+    "requirements": [
+      "Cam kết đến hết vòng thử nghiệm"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c05-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/startup.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "business"
+      ],
+      "goalTags": [
+        "career",
+        "specialize",
+        "communicate"
+      ],
+      "skillTags": [
+        "speaking",
+        "teamwork",
+        "leadership",
+        "creativity",
+        "problem"
+      ],
+      "outcomeTags": [
+        "project",
+        "competition"
+      ],
+      "activityTags": [
+        "project",
+        "workshop"
+      ],
+      "experienceTags": [
+        "solve",
+        "create"
+      ],
+      "environmentTags": [
+        "structured",
+        "challenging"
+      ],
+      "roleTags": [
+        "specialist",
+        "lead",
+        "partnerships",
+        "organizer"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c06",
+    "slug": "gac-dan-acoustic",
+    "name": "Gác Đàn Acoustic",
+    "shortName": "Gác Đàn",
+    "category": "arts",
+    "tagline": "Tìm bạn chơi nhạc, cùng tập và cùng biểu diễn.",
+    "description": "Không gian tập đàn theo nhóm nhỏ, từ hợp âm đầu tiên đến phối hợp chơi một bài hoàn chỉnh.",
+    "coverImageUrl": "/images/clubs/guitar.webp",
+    "isCoverIllustrative": true,
+    "featured": true,
+    "activities": [
+      {
+        "name": "Tập đàn theo cặp",
+        "description": "Luyện hợp âm và nhịp với bạn đồng hành.",
+        "type": "practice",
+        "frequency": "Mỗi tuần"
+      },
+      {
+        "name": "Giao lưu acoustic",
+        "description": "Tập biểu diễn và góp ý cho nhau.",
+        "type": "exchange",
+        "frequency": "Mỗi tháng"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Âm nhạc",
+        "description": "Chọn bài và hỗ trợ hòa tấu.",
+        "roleTags": [
+          "creative",
+          "specialist"
+        ],
+        "skillTags": [
+          "creativity",
+          "technical"
+        ]
+      },
+      {
+        "name": "Ban Chương trình",
+        "description": "Chuẩn bị lịch tập và buổi giao lưu.",
+        "roleTags": [
+          "organizer",
+          "member"
+        ],
+        "skillTags": [
+          "teamwork",
+          "leadership"
+        ]
+      }
+    ],
+    "benefits": [
+      "Làm quen kỹ năng chơi đàn",
+      "Tập biểu diễn trước nhóm nhỏ"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FIXED",
+      "sessions": [
+        {
+          "day": "THURSDAY",
+          "timeSlot": "EVENING",
+          "required": false
+        },
+        {
+          "day": "SATURDAY",
+          "timeSlot": "AFTERNOON",
+          "required": false
+        }
+      ],
+      "description": "Tối thứ Năm hoặc chiều thứ Bảy"
+    },
+    "monthlyFee": 100000,
+    "weeklyHours": 4,
+    "commitmentLevel": "LOW",
+    "requirements": [
+      "Trao đổi trước nếu cần mượn nhạc cụ"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c06-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/guitar.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "arts"
+      ],
+      "goalTags": [
+        "fun",
+        "friends",
+        "discover"
+      ],
+      "skillTags": [
+        "creativity",
+        "technical",
+        "confidence"
+      ],
+      "outcomeTags": [
+        "memories",
+        "belonging",
+        "confidence"
+      ],
+      "activityTags": [
+        "practice",
+        "exchange"
+      ],
+      "experienceTags": [
+        "create",
+        "meet",
+        "learn"
+      ],
+      "environmentTags": [
+        "friendly",
+        "learning"
+      ],
+      "roleTags": [
+        "creative",
+        "specialist",
+        "organizer",
+        "member"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c07",
+    "slug": "san-ro-cuoi-tuan",
+    "name": "Sân Rổ Cuối Tuần",
+    "shortName": "Sân Rổ",
+    "category": "sports",
+    "tagline": "Vận động đều đặn và tìm đồng đội trên sân.",
+    "description": "Nhóm tập bóng rổ theo trình độ, từ kỹ thuật dẫn bóng và ném rổ tới các trận giao hữu nội bộ.",
+    "coverImageUrl": "/images/clubs/basketball.webp",
+    "isCoverIllustrative": true,
+    "featured": false,
+    "activities": [
+      {
+        "name": "Tập kỹ thuật",
+        "description": "Khởi động, luyện dẫn và chuyền bóng.",
+        "type": "practice",
+        "frequency": "Mỗi tuần"
+      },
+      {
+        "name": "Giao hữu nội bộ",
+        "description": "Chia đội theo trình độ để luyện phối hợp.",
+        "type": "contest",
+        "frequency": "Hai tuần một lần"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Tập luyện",
+        "description": "Chuẩn bị bài tập và hướng dẫn người mới.",
+        "roleTags": [
+          "specialist",
+          "lead"
+        ],
+        "skillTags": [
+          "technical",
+          "teamwork"
+        ]
+      },
+      {
+        "name": "Ban Điều phối",
+        "description": "Quản lý lịch sân và chia đội.",
+        "roleTags": [
+          "organizer",
+          "member"
+        ],
+        "skillTags": [
+          "teamwork",
+          "leadership"
+        ]
+      }
+    ],
+    "benefits": [
+      "Duy trì nhịp vận động",
+      "Luyện phối hợp trong đội"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FIXED",
+      "sessions": [
+        {
+          "day": "SATURDAY",
+          "timeSlot": "MORNING",
+          "required": true
+        },
+        {
+          "day": "SUNDAY",
+          "timeSlot": "MORNING",
+          "required": false
+        }
+      ],
+      "description": "Sáng thứ Bảy và sáng Chủ nhật"
+    },
+    "monthlyFee": 110000,
+    "weeklyHours": 4,
+    "commitmentLevel": "MEDIUM",
+    "requirements": [
+      "Chuẩn bị giày thể thao và nước uống"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c07-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/basketball.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1546519638-68e109498ffc",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "sports"
+      ],
+      "goalTags": [
+        "fun",
+        "friends",
+        "discover"
+      ],
+      "skillTags": [
+        "teamwork",
+        "confidence",
+        "technical"
+      ],
+      "outcomeTags": [
+        "competition",
+        "belonging",
+        "memories"
+      ],
+      "activityTags": [
+        "practice",
+        "contest"
+      ],
+      "experienceTags": [
+        "move",
+        "meet"
+      ],
+      "environmentTags": [
+        "active",
+        "friendly"
+      ],
+      "roleTags": [
+        "specialist",
+        "lead",
+        "organizer",
+        "member"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c08",
+    "slug": "khung-hinh-studio",
+    "name": "Khung Hình Studio",
+    "shortName": "KHS",
+    "category": "arts",
+    "tagline": "Kể chuyện sinh viên qua ảnh và thiết kế.",
+    "description": "Cộng đồng cùng đi chụp theo chủ đề, xem lại bố cục và trao đổi về các sản phẩm truyền thông.",
+    "coverImageUrl": "/images/clubs/photo.webp",
+    "isCoverIllustrative": true,
+    "featured": false,
+    "activities": [
+      {
+        "name": "Dạo phố chụp ảnh",
+        "description": "Thực hành bằng điện thoại hoặc máy ảnh.",
+        "type": "practice",
+        "frequency": "Theo đợt"
+      },
+      {
+        "name": "Góp ý thiết kế",
+        "description": "Chia sẻ ảnh và thảo luận bố cục.",
+        "type": "workshop",
+        "frequency": "Mỗi tháng"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Hình ảnh",
+        "description": "Xây dựng chủ đề và biên tập ảnh.",
+        "roleTags": [
+          "creative",
+          "specialist"
+        ],
+        "skillTags": [
+          "technical",
+          "creativity"
+        ]
+      },
+      {
+        "name": "Ban Nội dung",
+        "description": "Viết mô tả, tổ chức buổi góp ý.",
+        "roleTags": [
+          "organizer",
+          "member"
+        ],
+        "skillTags": [
+          "speaking",
+          "teamwork"
+        ]
+      }
+    ],
+    "benefits": [
+      "Luyện quan sát và bố cục",
+      "Xây dựng bộ ảnh cá nhân"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FLEXIBLE",
+      "sessions": [],
+      "description": "Chọn buổi phù hợp theo đợt chụp"
+    },
+    "monthlyFee": null,
+    "weeklyHours": 3,
+    "commitmentLevel": "LOW",
+    "requirements": [
+      "Có thể dùng điện thoại để thực hành"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c08-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/photo.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "arts",
+        "media"
+      ],
+      "goalTags": [
+        "fun",
+        "discover",
+        "specialize"
+      ],
+      "skillTags": [
+        "creativity",
+        "technical",
+        "speaking"
+      ],
+      "outcomeTags": [
+        "project",
+        "memories"
+      ],
+      "activityTags": [
+        "practice",
+        "workshop",
+        "project"
+      ],
+      "experienceTags": [
+        "create",
+        "learn"
+      ],
+      "environmentTags": [
+        "friendly",
+        "learning"
+      ],
+      "roleTags": [
+        "creative",
+        "specialist",
+        "organizer",
+        "member"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c09",
+    "slug": "ban-tay-cong-dong",
+    "name": "Bàn Tay Cộng Đồng",
+    "shortName": "BTCD",
+    "category": "volunteering",
+    "tagline": "Dành một phần thời gian cho những việc có ích.",
+    "description": "Nhóm thực hiện dự án tình nguyện quy mô nhỏ, chuẩn bị vật dụng và hỗ trợ người tham gia tại địa điểm hoạt động.",
+    "coverImageUrl": "/images/clubs/volunteer.webp",
+    "isCoverIllustrative": true,
+    "featured": false,
+    "activities": [
+      {
+        "name": "Ca tình nguyện",
+        "description": "Chọn ca hỗ trợ theo từng chương trình.",
+        "type": "service",
+        "frequency": "Theo chương trình"
+      },
+      {
+        "name": "Chuẩn bị hậu cần",
+        "description": "Phân loại vật dụng và phối hợp giữa các ca.",
+        "type": "project",
+        "frequency": "Theo chương trình"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Hoạt động",
+        "description": "Lên kế hoạch và hỗ trợ điều phối.",
+        "roleTags": [
+          "organizer",
+          "lead"
+        ],
+        "skillTags": [
+          "leadership",
+          "teamwork"
+        ]
+      },
+      {
+        "name": "Ban Kết nối",
+        "description": "Đón người mới và liên hệ các nhóm.",
+        "roleTags": [
+          "people",
+          "partnerships",
+          "member"
+        ],
+        "skillTags": [
+          "speaking",
+          "teamwork"
+        ]
+      }
+    ],
+    "benefits": [
+      "Đóng góp cho cộng đồng",
+      "Thực hành hậu cần"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "FLEXIBLE",
+      "sessions": [],
+      "description": "Chọn ca theo lịch chương trình"
+    },
+    "monthlyFee": 0,
+    "weeklyHours": 3,
+    "commitmentLevel": "LOW",
+    "requirements": [
+      "Tham dự phần hướng dẫn trước mỗi hoạt động"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c09-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/volunteer.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1559027615-cd4628902d4a",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "volunteering"
+      ],
+      "goalTags": [
+        "impact",
+        "friends",
+        "communicate"
+      ],
+      "skillTags": [
+        "teamwork",
+        "leadership",
+        "speaking",
+        "problem"
+      ],
+      "outcomeTags": [
+        "community",
+        "belonging",
+        "project"
+      ],
+      "activityTags": [
+        "service",
+        "project",
+        "events"
+      ],
+      "experienceTags": [
+        "help",
+        "meet",
+        "solve"
+      ],
+      "environmentTags": [
+        "friendly",
+        "active"
+      ],
+      "roleTags": [
+        "organizer",
+        "lead",
+        "people",
+        "partnerships",
+        "member"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  },
+  {
+    "id": "c10",
+    "slug": "hau-truong-su-kien",
+    "name": "Hậu Trường Sự Kiện",
+    "shortName": "HTSK",
+    "category": "media",
+    "tagline": "Thử sức với nội dung, sân khấu và điều phối.",
+    "description": "Các nhóm tự lên kịch bản, thiết kế nội dung và chạy thử sự kiện nội bộ, từ việc đơn giản đến phụ trách một hạng mục.",
+    "coverImageUrl": "/images/clubs/events.webp",
+    "isCoverIllustrative": true,
+    "featured": false,
+    "activities": [
+      {
+        "name": "Lên kịch bản",
+        "description": "Chia vai và chuẩn bị thông điệp.",
+        "type": "events",
+        "frequency": "Theo sự kiện"
+      },
+      {
+        "name": "Chạy thử chương trình",
+        "description": "Kiểm tra thiết bị và bàn giao ca.",
+        "type": "practice",
+        "frequency": "Theo sự kiện"
+      }
+    ],
+    "departments": [
+      {
+        "name": "Ban Tổ chức",
+        "description": "Phụ trách hậu cần và tiến độ.",
+        "roleTags": [
+          "organizer",
+          "lead"
+        ],
+        "skillTags": [
+          "leadership",
+          "teamwork"
+        ]
+      },
+      {
+        "name": "Ban Truyền thông",
+        "description": "Thiết kế ấn phẩm và viết nội dung.",
+        "roleTags": [
+          "creative",
+          "partnerships",
+          "member"
+        ],
+        "skillTags": [
+          "creativity",
+          "speaking"
+        ]
+      }
+    ],
+    "benefits": [
+      "Hiểu quy trình tổ chức",
+      "Thử vai trò điều phối hoặc sáng tạo"
+    ],
+    "achievements": [],
+    "schedule": {
+      "type": "UNKNOWN",
+      "sessions": [],
+      "description": "Lịch đang chờ xác nhận"
+    },
+    "monthlyFee": null,
+    "weeklyHours": null,
+    "commitmentLevel": null,
+    "requirements": [
+      "Trao đổi để chọn đầu việc phù hợp"
+    ],
+    "recruitment": null,
+    "gallery": [
+      {
+        "id": "c10-cover",
+        "type": "IMAGE",
+        "url": "/images/clubs/events.webp",
+        "caption": "Ảnh minh họa hoạt động",
+        "sourceUrl": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622",
+        "isIllustrative": true
+      }
+    ],
+    "matchingProfile": {
+      "interestTags": [
+        "media"
+      ],
+      "goalTags": [
+        "career",
+        "communicate",
+        "fun"
+      ],
+      "skillTags": [
+        "leadership",
+        "creativity",
+        "teamwork",
+        "speaking"
+      ],
+      "outcomeTags": [
+        "project",
+        "confidence",
+        "memories"
+      ],
+      "activityTags": [
+        "events",
+        "practice",
+        "project"
+      ],
+      "experienceTags": [
+        "create",
+        "solve",
+        "meet"
+      ],
+      "environmentTags": [
+        "active",
+        "structured"
+      ],
+      "roleTags": [
+        "organizer",
+        "lead",
+        "creative",
+        "partnerships",
+        "member"
+      ],
+      "beginnerFriendly": true,
+      "experienceRequired": false
+    },
+    "sources": [],
+    "lastUpdatedAt": null,
+    "isDemo": true
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "research",
+    "name": "Học thuật",
+    "description": "Nghiên cứu, học hỏi và đào sâu kiến thức",
+    "icon": "FlaskConical",
+    "tone": "sage"
+  },
+  {
+    "id": "technology",
+    "name": "Công nghệ",
+    "description": "Lập trình, kỹ thuật và xây dựng sản phẩm",
+    "icon": "CodeXml",
+    "tone": "mint"
+  },
+  {
+    "id": "languages",
+    "name": "Ngoại ngữ",
+    "description": "Ngôn ngữ, văn hóa và giao lưu",
+    "icon": "Languages",
+    "tone": "peach"
+  },
+  {
+    "id": "business",
+    "name": "Kinh doanh",
+    "description": "Khởi nghiệp và phát triển ý tưởng",
+    "icon": "Lightbulb",
+    "tone": "sand"
+  },
+  {
+    "id": "arts",
+    "name": "Nghệ thuật",
+    "description": "Âm nhạc, hình ảnh và sáng tạo",
+    "icon": "Palette",
+    "tone": "lilac"
+  },
+  {
+    "id": "sports",
+    "name": "Thể thao",
+    "description": "Vận động, luyện tập và thi đấu",
+    "icon": "Trophy",
+    "tone": "sky"
+  },
+  {
+    "id": "volunteering",
+    "name": "Tình nguyện",
+    "description": "Đóng góp cho cộng đồng",
+    "icon": "HeartHandshake",
+    "tone": "rose"
+  },
+  {
+    "id": "media",
+    "name": "Truyền thông",
+    "description": "Sáng tạo nội dung và tổ chức sự kiện",
+    "icon": "Megaphone",
+    "tone": "olive"
+  }
+]

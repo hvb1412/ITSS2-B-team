@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": 1,
+      "title": "Điều bạn muốn đạt được",
+      "questions": [
+        {
+          "id": "q1",
+          "title": "Bạn muốn nhận được điều gì nhất khi tham gia CLB?",
+          "type": "SINGLE_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "specialize",
+              "label": "Kiến thức và kinh nghiệm chuyên môn"
+            },
+            {
+              "value": "communicate",
+              "label": "Kỹ năng giao tiếp và làm việc nhóm"
+            },
+            {
+              "value": "friends",
+              "label": "Những người bạn mới"
+            },
+            {
+              "value": "career",
+              "label": "Cơ hội phát triển nghề nghiệp"
+            },
+            {
+              "value": "fun",
+              "label": "Niềm vui và trải nghiệm"
+            },
+            {
+              "value": "impact",
+              "label": "Cơ hội đóng góp cho cộng đồng"
+            },
+            {
+              "value": "discover",
+              "label": "Tôi muốn khám phá bản thân"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "title": "Những lĩnh vực nào khiến bạn muốn tìm hiểu thêm?",
+          "type": "MULTIPLE_CHOICE",
+          "required": true,
+          "max": 3,
+          "options": [
+            {
+              "value": "research",
+              "label": "Học thuật và nghiên cứu"
+            },
+            {
+              "value": "technology",
+              "label": "Công nghệ và kỹ thuật"
+            },
+            {
+              "value": "languages",
+              "label": "Ngoại ngữ và văn hóa"
+            },
+            {
+              "value": "business",
+              "label": "Kinh doanh và khởi nghiệp"
+            },
+            {
+              "value": "arts",
+              "label": "Nghệ thuật và sáng tạo"
+            },
+            {
+              "value": "sports",
+              "label": "Thể thao"
+            },
+            {
+              "value": "volunteering",
+              "label": "Tình nguyện và cộng đồng"
+            },
+            {
+              "value": "media",
+              "label": "Truyền thông và sự kiện"
+            },
+            {
+              "value": "unknown",
+              "label": "Tôi chưa xác định được",
+              "exclusive": true
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "title": "Nếu có một học kỳ để phát triển bản thân, bạn muốn cải thiện điều gì?",
+          "type": "MULTIPLE_CHOICE",
+          "required": true,
+          "max": 3,
+          "options": [
+            {
+              "value": "technical",
+              "label": "Kỹ năng chuyên môn"
+            },
+            {
+              "value": "speaking",
+              "label": "Giao tiếp và thuyết trình"
+            },
+            {
+              "value": "teamwork",
+              "label": "Làm việc nhóm"
+            },
+            {
+              "value": "language",
+              "label": "Ngoại ngữ"
+            },
+            {
+              "value": "leadership",
+              "label": "Lãnh đạo và tổ chức"
+            },
+            {
+              "value": "creativity",
+              "label": "Sáng tạo"
+            },
+            {
+              "value": "problem",
+              "label": "Giải quyết vấn đề"
+            },
+            {
+              "value": "confidence",
+              "label": "Sự tự tin"
+            },
+            {
+              "value": "unknown",
+              "label": "Chưa xác định được",
+              "exclusive": true
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "title": "Hãy tưởng tượng cuối học kỳ, điều gì khiến bạn cảm thấy việc tham gia CLB là xứng đáng?",
+          "type": "SCENARIO_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "project",
+              "label": "Hoàn thành một dự án thực tế"
+            },
+            {
+              "value": "competition",
+              "label": "Tham gia một cuộc thi hoặc đạt thành tích"
+            },
+            {
+              "value": "belonging",
+              "label": "Có một nhóm bạn thân thiết"
+            },
+            {
+              "value": "confidence",
+              "label": "Tự tin hơn khi giao tiếp"
+            },
+            {
+              "value": "community",
+              "label": "Tạo ra giá trị cho cộng đồng"
+            },
+            {
+              "value": "memories",
+              "label": "Có nhiều trải nghiệm vui vẻ và đáng nhớ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Trải nghiệm bạn mong muốn",
+      "questions": [
+        {
+          "id": "q5",
+          "title": "Bạn muốn tham gia những hoạt động nào?",
+          "type": "MULTIPLE_CHOICE",
+          "required": true,
+          "max": 3,
+          "options": [
+            {
+              "value": "workshop",
+              "label": "Workshop và học hỏi"
+            },
+            {
+              "value": "contest",
+              "label": "Nghiên cứu và cuộc thi"
+            },
+            {
+              "value": "project",
+              "label": "Dự án thực tế"
+            },
+            {
+              "value": "exchange",
+              "label": "Giao lưu và kết nối"
+            },
+            {
+              "value": "practice",
+              "label": "Luyện tập và biểu diễn"
+            },
+            {
+              "value": "events",
+              "label": "Tổ chức sự kiện"
+            },
+            {
+              "value": "service",
+              "label": "Hoạt động cộng đồng"
+            },
+            {
+              "value": "variety",
+              "label": "Tôi muốn thử nhiều loại hoạt động",
+              "exclusive": true
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "title": "Bạn có một buổi chiều rảnh và được mời tham gia một hoạt động. Bạn sẽ chọn gì?",
+          "type": "SCENARIO_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "learn",
+              "label": "Học một kỹ năng mới"
+            },
+            {
+              "value": "solve",
+              "label": "Cùng nhóm giải quyết một vấn đề"
+            },
+            {
+              "value": "meet",
+              "label": "Tham gia một buổi giao lưu"
+            },
+            {
+              "value": "create",
+              "label": "Thực hiện một hoạt động sáng tạo"
+            },
+            {
+              "value": "move",
+              "label": "Tham gia hoạt động thể chất"
+            },
+            {
+              "value": "help",
+              "label": "Giúp đỡ những người khác"
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "title": "Bạn muốn tham gia môi trường CLB như thế nào?",
+          "type": "SINGLE_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "structured",
+              "label": "Có kế hoạch và mục tiêu rõ ràng"
+            },
+            {
+              "value": "friendly",
+              "label": "Thân thiện, thoải mái và linh hoạt"
+            },
+            {
+              "value": "active",
+              "label": "Năng động, nhiều sự kiện"
+            },
+            {
+              "value": "learning",
+              "label": "Tập trung vào học hỏi và phát triển"
+            },
+            {
+              "value": "challenging",
+              "label": "Có nhiều cơ hội thử thách"
+            },
+            {
+              "value": "none",
+              "label": "Không có ưu tiên cụ thể",
+              "exclusive": true
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "title": "Bạn muốn thử sức với vai trò nào?",
+          "type": "MULTIPLE_CHOICE",
+          "required": true,
+          "max": 2,
+          "options": [
+            {
+              "value": "specialist",
+              "label": "Chuyên môn và nghiên cứu"
+            },
+            {
+              "value": "creative",
+              "label": "Truyền thông và sáng tạo"
+            },
+            {
+              "value": "organizer",
+              "label": "Tổ chức sự kiện"
+            },
+            {
+              "value": "people",
+              "label": "Nhân sự và kết nối"
+            },
+            {
+              "value": "partnerships",
+              "label": "Đối ngoại"
+            },
+            {
+              "value": "lead",
+              "label": "Quản lý và dẫn dắt"
+            },
+            {
+              "value": "member",
+              "label": "Thành viên tham gia thông thường"
+            },
+            {
+              "value": "explore",
+              "label": "Chưa biết, muốn trải nghiệm trước",
+              "exclusive": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Điều kiện tham gia",
+      "questions": [
+        {
+          "id": "q9",
+          "title": "Bạn có thể tham gia CLB vào những thời điểm nào?",
+          "type": "MULTIPLE_CHOICE",
+          "required": true,
+          "max": 21,
+          "options": [
+            {
+              "value": "flexible",
+              "label": "Linh hoạt",
+              "exclusive": true
+            },
+            {
+              "value": "unknown",
+              "label": "Chưa xác định lịch",
+              "exclusive": true
+            }
+          ],
+          "layout": "SCHEDULE"
+        },
+        {
+          "id": "q10",
+          "title": "Bạn có thể dành tối đa bao nhiêu giờ mỗi tuần cho CLB?",
+          "type": "SINGLE_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "2",
+              "label": "2 giờ"
+            },
+            {
+              "value": "4",
+              "label": "4 giờ"
+            },
+            {
+              "value": "6",
+              "label": "6 giờ"
+            },
+            {
+              "value": "8",
+              "label": "8 giờ"
+            },
+            {
+              "value": "12",
+              "label": "12 giờ"
+            },
+            {
+              "value": "flexible",
+              "label": "Có thể linh hoạt"
+            },
+            {
+              "value": "unknown",
+              "label": "Chưa xác định được"
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "title": "Ngân sách tối đa mỗi tháng của bạn là bao nhiêu?",
+          "type": "SINGLE_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "0",
+              "label": "Chỉ tham gia CLB miễn phí"
+            },
+            {
+              "value": "100000",
+              "label": "100.000 VNĐ"
+            },
+            {
+              "value": "200000",
+              "label": "200.000 VNĐ"
+            },
+            {
+              "value": "300000",
+              "label": "300.000 VNĐ"
+            },
+            {
+              "value": "500000",
+              "label": "500.000 VNĐ"
+            },
+            {
+              "value": "unlimited",
+              "label": "Chi phí không phải vấn đề quan trọng"
+            },
+            {
+              "value": "unknown",
+              "label": "Chưa xác định được"
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "title": "Bạn có thể cam kết ở mức độ nào?",
+          "type": "SINGLE_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "LOW",
+              "label": "Tham gia khi có thời gian"
+            },
+            {
+              "value": "MEDIUM",
+              "label": "Tham gia đều đặn"
+            },
+            {
+              "value": "HIGH",
+              "label": "Sẵn sàng nhận nhiệm vụ và trách nhiệm"
+            },
+            {
+              "value": "unknown",
+              "label": "Chưa xác định được"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Ưu tiên và lựa chọn",
+      "questions": [
+        {
+          "id": "q13",
+          "title": "Bạn đã có kinh nghiệm tham gia CLB chưa?",
+          "type": "SINGLE_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "new",
+              "label": "Chưa từng tham gia"
+            },
+            {
+              "value": "tried",
+              "label": "Đã tham gia một vài hoạt động"
+            },
+            {
+              "value": "member",
+              "label": "Đã từng là thành viên CLB"
+            },
+            {
+              "value": "led",
+              "label": "Đã từng đảm nhận nhiệm vụ hoặc quản lý"
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "title": "Nếu một CLB rất thú vị nhưng lịch sinh hoạt hoặc chi phí chưa phù hợp, bạn sẽ làm gì?",
+          "type": "SCENARIO_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "strict",
+              "label": "Chỉ chọn CLB đáp ứng điều kiện hiện tại"
+            },
+            {
+              "value": "moderate",
+              "label": "Có thể cân nhắc nếu sự khác biệt không quá lớn"
+            },
+            {
+              "value": "open",
+              "label": "Sẵn sàng tìm cách điều chỉnh nếu thực sự yêu thích"
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "title": "Khi lựa chọn CLB, điều gì quan trọng nhất với bạn?",
+          "type": "SINGLE_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "interest",
+              "label": "CLB phải đúng sở thích"
+            },
+            {
+              "value": "goal",
+              "label": "CLB phải giúp tôi đạt mục tiêu phát triển"
+            },
+            {
+              "value": "experience",
+              "label": "Hoạt động và môi trường phải phù hợp"
+            },
+            {
+              "value": "practical",
+              "label": "Phải phù hợp với thời gian và chi phí"
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "title": "Bạn muốn hệ thống đề xuất CLB theo hướng nào?",
+          "type": "SINGLE_CHOICE",
+          "required": true,
+          "max": 1,
+          "options": [
+            {
+              "value": "focused",
+              "label": "Ưu tiên CLB đúng với mong muốn hiện tại"
+            },
+            {
+              "value": "balanced",
+              "label": "Kết hợp CLB phù hợp và những lựa chọn mới"
+            },
+            {
+              "value": "discover",
+              "label": "Ưu tiên khám phá các lĩnh vực chưa từng nghĩ đến"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
